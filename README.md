@@ -32,7 +32,7 @@ Hour,Power
 Clone the repository:
 
 Bash
-git clone https://github.com/your-username/smartpower-detector.git
+git clone https://github.com/Yunus-cyber1/smartpower-detector.git
 Install dependencies:
 
 Bash
