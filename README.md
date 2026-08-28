@@ -3,6 +3,13 @@
 🛡️ SmartPower Anomaly Detector
 SmartPower Anomaly Detector is a Python-based analytical tool designed for real-time energy monitoring and automated anomaly detection. This project demonstrates a robust integration of Object-Oriented Programming (OOP), statistical data analysis, and professional visualization.
 🚀 Key FeaturesAutomated Pipeline: Seamless flow from raw CSV ingestion to graphical report generation.Statistical Filtering: Leverages the $2\sigma$ (two standard deviations) rule to dynamically calculate anomaly thresholds.Interactive Visualization: Clear Matplotlib-based charts highlighting critical spikes in consumption.Customizable Sensitivity: Easily adjust the detection rigor (Sigma parameter) via class methods.
+## 🛣️ Active Development & Roadmap
+
+This repository represents the **stable core release** for single-household analysis. The project is currently being refactored and expanded with the following planned modules:
+
+* [ ] **Multi-Property Street Analysis:** Refactoring code structure into a modular directory model to process datasets across multiple houses on a street simultaneously.
+* [ ] **Consultancy Tariff API Integration:** Integrating a live rate API to dynamically calculate monetary costs based on hourly tariff rates.
+* [ ] **Automated Reporting:** Expanding automated output generation for multi-house energy distribution reports.
 🛠 Tech Stack
 Python 3.x
 
@@ -22,7 +29,7 @@ Format: Ensure it has two columns: Hour and Power.
 Run: Execute the script, and the PowerAnalyzer class will automatically adapt its threshold to your specific dataset.
 Example data.csv:
 
-Фрагмент кода
+
 Hour,Power
 0,120
 1,115
